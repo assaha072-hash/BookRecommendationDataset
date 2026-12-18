@@ -1,0 +1,113 @@
+{
+    "categories": [
+        {
+            "id": 1,
+            "name": "Deep Learning Book"
+        },
+        {
+            "id": 2,
+            "name": "Taxonomy Chart"
+        },
+        {
+            "id": 3,
+            "name": "Classic recommendation Book"
+        }
+    ],
+    "images": [
+        {
+            "id": 101,
+            "file_name": "DeepRec.png",
+            "width": 955,
+            "height": 521
+        },
+        {
+            "id": 102,
+            "file_name": "recsys_taxonomy2.png",
+            "width": 1234,
+            "height": 404
+        },
+        {
+            "id": 103,
+            "file_name": "classicRec.png",
+            "width": 914,
+            "height": 529
+        }
+    ],
+    "annotations": [
+        {
+            "id": 1,
+            "image_id": 101,
+            "category_id": 1,
+            "bbox": [
+                50,
+                50,
+                300,
+                400
+            ],
+            "segmentation": [
+                [
+                    50,
+                    50,
+                    350,
+                    50,
+                    350,
+                    450,
+                    50,
+                    450
+                ]
+            ],
+            "area": 120000,
+            "iscrowd": 0
+        },
+        {
+            "id": 2,
+            "image_id": 102,
+            "category_id": 2,
+            "bbox": [
+                100,
+                20,
+                1000,
+                350
+            ],
+            "segmentation": [
+                [
+                    100,
+                    20,
+                    1100,
+                    20,
+                    1100,
+                    370,
+                    100,
+                    370
+                ]
+            ],
+            "area": 350000,
+            "iscrowd": 0
+        },
+        {
+            "id": 3,
+            "image_id": 103,
+            "category_id": 3,
+            "bbox": [
+                80,
+                40,
+                400,
+                450
+            ],
+            "segmentation": [
+                [
+                    80,
+                    40,
+                    480,
+                    40,
+                    480,
+                    490,
+                    80,
+                    490
+                ]
+            ],
+            "area": 180000,
+            "iscrowd": 0
+        }
+    ]
+}

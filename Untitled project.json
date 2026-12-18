@@ -1,0 +1,1 @@
+{"files":[{"id":"1d2db955-0d3a-4048-bf32-8e3b125737d8","name":"appsscript","type":"json","source":"{\n  \"timeZone\": \"Asia/Dhaka\",\n  \"dependencies\": {\n  },\n  \"exceptionLogging\": \"STACKDRIVER\",\n  \"runtimeVersion\": \"V8\"\n}"},{"id":"59b1c353-c40e-4f39-96ac-ad02c41aa609","name":"Code","type":"server_js","source":"function myFunction() {\n  \n}\n"}]}
